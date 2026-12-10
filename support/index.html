@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storm Stack support and privacy</title>
+<meta name="claude:search" content="Support, privacy policy and terms of use for the Storm Stack iPhone app, a live coast and ocean conditions app for Malibu to Palos Verdes built on NOAA data. Plain single-column policy page with a contact email.">
+<style>
+/* VOICE: plain and formal, a well-set memo
+   IDEA: the fine print a harbourmaster pins by the door
+   PICTURE: the app's stacked-wave stripe across the top
+   COLOUR and TYPE: navy ink on white, the stack colours only in the stripe; system serif headings, system sans text
+   LAYOUT: one calm column, section links at the top */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1520);--ink:light-dark(#0b1d2e,#e8eef2);--dim:light-dark(#4a5a68,#a7b6c1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.stripe{height:14px;background:linear-gradient(#ff8a65 0 25%,#ffb020 25% 50%,#3fe0c5 50% 75%,#0f6f78 75%)}
+main{max-width:700px;margin:0 auto;padding:clamp(24px,5vw,56px) 20px 64px}
+h1{font:600 clamp(30px,6vw,42px)/1.1 Georgia,"Iowan Old Style",serif;margin:0 0 6px}
+h2{font:600 24px/1.2 Georgia,"Iowan Old Style",serif;margin:40px 0 8px;scroll-margin-top:16px}
+p,li{color:var(--ink)}.dim{color:var(--dim)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0}
+a{color:#0f6f78}:root[data-theme=dark] a{color:#3fe0c5}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#3fe0c5}}
+</style></head><body>
+<div class="stripe"></div>
+<main>
+<h1>Storm Stack</h1>
+<p class="dim">Live coast and ocean conditions for Malibu to Palos Verdes, built on NOAA data. Updated December 9, 2026.</p>
+<nav><a href="#support">Support</a><a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a></nav>
+
+<h2 id="support">Support</h2>
+<p>Questions, bugs or ideas: email <a href="mailto:spatial.barry@gmail.com">spatial.barry@gmail.com</a> (spatial.barry@gmail.com). Please say which mode you were using and what you saw. We aim to reply within a few days.</p>
+<p>If a number looks wrong, it may be a NOAA buoy or gauge that is temporarily offline. The app says so at the top when a source is missing.</p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p>Storm Stack has no accounts, no sign-in, no ads and no analytics or tracking.</p>
+<ul>
+<li><b>What stays on your phone.</b> Your chosen mode and your reminder settings are saved on your device only. Reminders are scheduled by your phone from the tide tables; nothing about them is sent to us.</li>
+<li><b>What the app downloads.</b> The app asks our data server for the latest public NOAA and National Weather Service readings. The request contains no personal information. Like any web server, our hosting provider (Supabase) may briefly keep standard technical logs, such as the IP address of a request, to run and protect the service.</li>
+<li><b>What we do not collect.</b> We do not collect your name, email, location, contacts or device identifiers, and we do not sell or share any data.</li>
+<li><b>Children.</b> The app is suitable for general audiences and collects no personal information from anyone.</li>
+</ul>
+<p>Questions about privacy: <a href="mailto:spatial.barry@gmail.com">spatial.barry@gmail.com</a>.</p>
+
+<h2 id="terms">Terms of use</h2>
+<p>Storm Stack shows public data from NOAA's National Data Buoy Center, NOAA tide station 9410840 at Santa Monica, NOAA's Climate Prediction Center and the National Weather Service, together with Storm Stack's own estimates (the shoreline stack, the swell detective and the Pacific simulator).</p>
+<ul>
+<li>It is not for navigation, emergencies or safety decisions. Follow official National Weather Service and local agency warnings.</li>
+<li>Estimates can be wrong, and data can be late or missing. The app is provided as it is, without warranty.</li>
+<li>Fishing, harvesting and water-quality information is a summary. Check the California Department of Fish and Wildlife, the California Department of Public Health and LA County Public Health for current rules and advisories.</li>
+</ul>
+</main></body></html>
